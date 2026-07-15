@@ -1,0 +1,42 @@
+body{
+   font-family:Arial,sans-serif;
+   margin:0;
+   background:#f4f7fb;
+   color: #333;    
+}
+
+header{
+    background:#0a66c2;
+    colour:white;
+    padding:40px;
+    text-align:center;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+nav a{
+    colour:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+section{
+    padding:40px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+footer{
+    background:#0a66c2;
+    colour:white;
+    text-align:center;
+    padding:15px;
+}
